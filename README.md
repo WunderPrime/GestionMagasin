@@ -80,7 +80,7 @@ elles sont directement compilées avec le projet.
 ### Avec CMake (recommandé)
 
 ```bash
-git clone https://github.com/WunderPrime/GestionMagasin.git
+git clone https://github.com/WunderPrime/StoreManagement.git
 cd GestionMagasinWeb/backend
 
 mkdir build && cd build
@@ -95,7 +95,7 @@ cd ..                          # on revient dans backend/ avant de lancer
 ### Sans CMake (g++ direct)
 
 ```bash
-git clone https://github.com/WunderPrime/GestionMagasin.git
+git clone https://github.com/WunderPrime/StoreManagement.git
 cd GestionMagasinWeb/backend
 
 g++ -std=c++17 -Wall -Wextra -Iinclude -Iexternal -pthread src/*.cpp -o build/gestion_magasin_api
